@@ -1,13 +1,20 @@
 // [[doc]] = nota que abre el documento
 const HIST=[
+{k:'Oiartzun · 1492',t:'Una casa entre hayas',b:[
+'En agosto de 1492 los Reyes Católicos ponen bajo su protección a un ferrón de Oiartzun, Juan de Fagoaga, a sus criados, su ganado y sus ferrerías.[[sal]] Es el papel más antiguo que he encontrado sobre ellos. El apellido es el nombre de su casa y quiere decir lugar de hayas.',
+{f:'sal',crop:[.02,.02,.96,.3],c:'La carta de 1492, con su nombre arriba'},
+'Cien años después el dueño es Martín. Tiene dos hijos de soltero, Miguel y Juan. En 1585 la justicia los persigue por quemar los montes comunales y los dos cruzan a Navarra. En su testamento, Martín los reconoce y les deja cien reales a cada uno para un vestido.[[eje]]',
+'De esa casa salen los Fagoaga de Zugarramurdi, los de Hondarribia y los que se hicieron marqueses en México. Los nuestros probablemente también, pero falta un eslabón para demostrarlo.']},
 {k:'Bera · 1707',t:'Una casa en Bera',b:[
 'La rama de Requena empieza en Bera, en la muga de Navarra con Gipuzkoa. Miguel de Fagoaga y Josefa de Alzuguren tienen allí a Norberto el 6 de junio de 1707.',
 'Norberto se casa con Mariana de Alzate. Tienen diez hijos entre 1736 y 1762. La partida de bautismo de uno de ellos, Pedro José, nombra a los cuatro abuelos.[[mil0]] Es el documento más antiguo de la rama de Requena.',
+'De Miguel no se sabe quiénes eran sus padres. Nació hacia 1670 y murió en Bera en 1735. En 1637 ya vivía allí un Diego de Fagoaga.[[d37]] Podría ser su abuelo.',
 {f:'arb',c:'El árbol que guardaba la familia'}]},
 {k:'Cuéllar y Castellón · 1793',t:'Su persona para la guerra',b:[
 'Martín Esteban, el octavo de esos hijos, deja Navarra. En 1793 lleva los libros de la Renta del Tabaco en Cuéllar, en Segovia. España está en guerra con la Francia revolucionaria y la gente ofrece al rey lo que tiene: mulas, misas, dinero. Él ofrece ir en persona.[[mil]]',
 {f:'mil',crop:[0,.36,1,.45],c:'Gazeta de Gerona, 9 de diciembre de 1793'},
-'En 1809 un Martín Esteban de Fagoaga manda como segundo una partida en Castellón. El nombre es tan raro que cuesta pensar en otro. Dos de sus hijos trabajan después para Hacienda, uno en Valencia y otro en Sevilla. Un tercero, Juan, lleva la familia a Requena.']},
+'En 1809 un Martín Esteban de Fagoaga manda como segundo una partida en Castellón. El nombre es tan raro que cuesta pensar en otro. Dos de sus hijos trabajan después para Hacienda, uno en Valencia y otro en Sevilla. Un tercero, Juan, lleva la familia a Requena.',
+'Es probable que Juan naciera en Castellón. Un Juan José Fagoaga nacido allí es abogado en Valencia en 1826 y alcalde mayor de Villarrobledo en 1830.[[d26]]']},
 {k:'Requena · 1844',t:'Las dos familias de Enrique',b:[
 'Enrique Fagoaga y Rico, el nieto de Martín Esteban, tiene dos familias. Con Isidra Honrubia, tres hijas. Isidra muere en 1871, el año en que nace la pequeña. En 1885 se casa con Isabel Gil Alarte y tiene otros tres hijos.',
 'La hija mediana, Belén, se casa con Alejandro Gil Alarte, el hermano de su madrastra. De ese cruce nace Lucio Gil de Fagoaga, el catedrático que trajo la psicotecnia a España. Por un lado es sobrino del Enrique más joven. Por el otro, su primo.',

@@ -37,8 +37,8 @@ const HIST=[
 'En febrero de 1928 Las Provincias felicita al matrimonio: la nena ha superado una enfermedad.[[nen]] Es seguramente Isabel. Trece años después será ella quien cuente cómo murió su padre.',
 {f:'nen',crop:[.255,.285,.255,.25],c:'Las Provincias, 14 de febrero de 1928'}]},
 {k:'Bera y Erratzu · 1921',t:'Un tenor y un maestro',b:[
-'Isidoro Fagoaga nace en un caserío de Bera en 1893 y emigra joven a Argentina. En 1921 debuta en el San Carlo de Nápoles. Será uno de los grandes tenores de Wagner en Italia. También fue escritor.[[d45]]',
-'En Erratzu, en la casa Etxebeltzea, nace en 1897 Blas Fagoaga, sacerdote. Enseña euskera durante décadas en el seminario de Pamplona. De ninguno de los dos sé cómo enlaza con las demás ramas.']},
+'Isidoro Fagoaga nace en un caserío de Bera en 1893 y emigra joven a Argentina. Es de los nuestros: desciende de Norberto de Fagoaga, igual que Enrique Fagoaga Gil, que nació un año antes en Requena. En 1921 debuta en el San Carlo de Nápoles. Será uno de los grandes tenores de Wagner en Italia. También fue escritor.[[d45]]',
+'En Erratzu, en la casa Etxebeltzea, nace en 1897 Blas Fagoaga, sacerdote. Enseña euskera durante décadas en el seminario de Pamplona. No sé cómo enlaza con las demás ramas.']},
 {k:'Burgos · verano de 1936',t:'El gobernador de Burgos',b:[
 'En julio de 1936 los sublevados detienen en Burgos a Julián Fagoaga Reus, el gobernador civil de la República. Lo fusilan semanas después. No consta que fuera pariente de los de Requena, donde la guerra llegó a los Fagoaga desde el otro bando.']},
 {k:'Requena · 21 de octubre de 1936',t:'La tarde del 21 de octubre',b:[

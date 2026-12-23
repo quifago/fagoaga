@@ -6,14 +6,14 @@ const HIST=[
 {f:'sal',crop:[.02,.02,.96,.3],c:'La carta de 1492, con su nombre arriba'},
 'En 1499 Juan es alcalde, y el padrón del valle cuenta lo que tiene: la casa con su lagar, la ferrería, un molino, manzanos y 120 castaños.[[d99]]',
 'Cien años después el dueño es Martín. Tiene dos hijos de soltero, Miguel y Juan. En 1585 la justicia los persigue por quemar los montes comunales y los dos cruzan a Navarra. En su testamento, Martín los reconoce y les deja cien reales a cada uno para un vestido.[[eje]]',
-'De esa casa salen los Fagoaga de Zugarramurdi, los de Hondarribia y los que se hicieron marqueses en México. Los nuestros probablemente también, pero falta un eslabón para demostrarlo.']},
+'De esa casa salen los Fagoaga de Zugarramurdi, los de Hondarribia y los que se hicieron marqueses en México. Los nuestros probablemente también, a través de Zugarramurdi, pero falta demostrarlo.']},
 {k:'Ciudad de México · 1697',t:'Oro y plata',b:[
 'Francisco de Fagoaga sale de Oiartzun con unos 18 años y dos primos. En México se casa con la hija de un comerciante rico y arrienda el apartado, el oficio de separar el oro de la plata. Muere en 1736, banquero y caballero de Santiago, con diez hijos.[[d0]]',
 'Su hijo Francisco Manuel es el primer marqués del Apartado en 1772. Seis años después la Corona se queda con el negocio. La familia sigue con las minas. En Sombrerete, una sola veta les da cuatro millones de pesos en unos meses, según Humboldt.']},
 {k:'Bera · 1707',t:'Una casa en Bera',b:[
 'La rama de Requena empieza en Bera, en la muga de Navarra con Gipuzkoa. Miguel de Fagoaga y Josefa de Alzuguren tienen allí a Norberto el 6 de junio de 1707.',
 'Norberto se casa con Mariana de Alzate. Tienen diez hijos entre 1736 y 1762. La partida de bautismo de uno de ellos, Pedro José, nombra a los cuatro abuelos.[[mil0]] Es el documento más antiguo de la rama de Requena.',
-'De Miguel no se sabe quiénes eran sus padres. Nació hacia 1670 y murió en Bera en 1735. En 1637 ya vivía allí un Diego de Fagoaga.[[d37]] Podría ser su abuelo.',
+'Miguel nació hacia 1670 y murió en Bera en 1735. Nadie ha encontrado sus padres, pero hay una pista. El 17 de febrero de 1672 bautizan en Zugarramurdi a un Miguel, hijo natural de Joan López Orozco y de María de Fagoaga.[[d72]] El padrino es su tío, otro Miguel de Fagoaga.','Dos árboles dicen que nuestro Miguel se bautizó justo allí. Si es él, el apellido nos llega por una mujer. No está probado: del libro de Bera faltan en el índice los bautismos de 1658 a 1687.',
 {f:'arb',c:'El árbol que guardaba la familia'}]},
 {k:'Cuéllar y Castellón · 1793',t:'Su persona para la guerra',b:[
 'Martín Esteban, el octavo de esos hijos, deja Navarra. En 1793 lleva los libros de la Renta del Tabaco en Cuéllar, en Segovia. España está en guerra con la Francia revolucionaria y la gente ofrece al rey lo que tiene: mulas, misas, dinero. Él ofrece ir en persona.[[mil]]',
@@ -65,4 +65,4 @@ const HIST=[
 'Conviene leer todo esto sabiendo quién preguntaba. La Causa General la hizo el bando vencedor para documentar los crímenes del vencido, mientras fusilaba a parte de los señalados. Las familias cuentan lo que vivieron y lo que creían. Los acusados no hablan en ninguna de estas páginas.']},
 {k:'Valencia · desde 1943',t:'Los Fagoaga Caridad',b:[
 'Enrique Fagoaga Cánovas estudia Medicina en Valencia en la promoción de 1943 a 1949. Es médico anestesista en el Clínico y en el Doctor Peset. Se casa con María Pilar Caridad Igelmo y tienen cinco hijos: María Pilar, Enrique, Rafael, María José y Javier.',
-'Enrique tiene a Quique y a Carlos. Rafael, a Paula y a Marta. María José, a Vicent. Javier, a Rocío y a Javier.','Y ya hay otra generación. Quique y Pau, hijos de Quique. Laia y Vera, de Marta. Valeria, Carlota y Gonzalo, de Rocío. Javier y Bosco, de Javier. Desde Miguel de Fagoaga, en Bera, son diez.']}];
+'Enrique tiene a Quique y a Carlos. Rafael, a Paula y a Marta. María José, a Vicent. Javier, a Rocío, a Javier y a Álvaro.','Y ya hay otra generación. Quique y Pau, hijos de Quique. Laia y Vera, de Marta. Valeria, Carlota y Gonzalo, de Rocío. Javier y Bosco, de Javier. Desde Miguel de Fagoaga, en Bera, son diez.']}];

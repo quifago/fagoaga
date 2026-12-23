@@ -5,6 +5,9 @@ const HIST=[
 {f:'sal',crop:[.02,.02,.96,.3],c:'La carta de 1492, con su nombre arriba'},
 'Cien años después el dueño es Martín. Tiene dos hijos de soltero, Miguel y Juan. En 1585 la justicia los persigue por quemar los montes comunales y los dos cruzan a Navarra. En su testamento, Martín los reconoce y les deja cien reales a cada uno para un vestido.[[eje]]',
 'De esa casa salen los Fagoaga de Zugarramurdi, los de Hondarribia y los que se hicieron marqueses en México. Los nuestros probablemente también, pero falta un eslabón para demostrarlo.']},
+{k:'Ciudad de México · 1697',t:'Oro y plata',b:[
+'Francisco de Fagoaga sale de Oiartzun con unos 18 años y dos primos. En México se casa con la hija de un comerciante rico y arrienda el apartado, el oficio de separar el oro de la plata. Muere en 1736, banquero y caballero de Santiago, con diez hijos.[[d0]]',
+'Su hijo Francisco Manuel es el primer marqués del Apartado en 1772. Seis años después la Corona se queda con el negocio. La familia sigue con las minas. En Sombrerete, una sola veta les da cuatro millones de pesos en unos meses, según Humboldt.']},
 {k:'Bera · 1707',t:'Una casa en Bera',b:[
 'La rama de Requena empieza en Bera, en la muga de Navarra con Gipuzkoa. Miguel de Fagoaga y Josefa de Alzuguren tienen allí a Norberto el 6 de junio de 1707.',
 'Norberto se casa con Mariana de Alzate. Tienen diez hijos entre 1736 y 1762. La partida de bautismo de uno de ellos, Pedro José, nombra a los cuatro abuelos.[[mil0]] Es el documento más antiguo de la rama de Requena.',
@@ -15,6 +18,13 @@ const HIST=[
 {f:'mil',crop:[0,.36,1,.45],c:'Gazeta de Gerona, 9 de diciembre de 1793'},
 'En 1809 un Martín Esteban de Fagoaga manda como segundo una partida en Castellón. El nombre es tan raro que cuesta pensar en otro. Dos de sus hijos trabajan después para Hacienda, uno en Valencia y otro en Sevilla. Un tercero, Juan, lleva la familia a Requena.',
 'Es probable que Juan naciera en Castellón. Un Juan José Fagoaga nacido allí es abogado en Valencia en 1826 y alcalde mayor de Villarrobledo en 1830.[[d26]]']},
+{k:'San Salvador y México · 1811',t:'Contra el rey',b:[
+'En San Salvador, Leandro y Mariano Fagoaga participan en los primeros levantamientos por la independencia, los de 1811 y 1814. Mariano pasa años preso en Guatemala. Su sobrino, Manuel José de Arce, será en 1825 el primer presidente de Centroamérica. No he encontrado de dónde llegó esta familia.',
+'En México, José María Fagoaga es detenido en 1815, acusado de apoyar a los insurgentes, y desterrado a la península. En 1821 se sienta en la Junta que gobierna el país recién nacido. No todos pensaban igual: José Mariano, su hermano, había apoyado a la Junta de Sevilla.']},
+{k:'Zugarramurdi · 1819',t:'Diez hermanos buscan su origen',b:[
+'Anacleto Fagoaga, alcalde del crimen en Granada, y sus nueve hermanos quieren que se les reconozca la hidalguía. Reúnen bodas, bautismos y contratos de siete generaciones, hasta llegar a Martín, el de la torre de Oiartzun. En septiembre de 1819 ganan el pleito. Al año siguiente lo imprimen.[[eje]]',
+{f:'eje',pg:3,crop:[.06,.08,.74,.62],c:'El testamento de Martín, en el libro de 1820'},
+'Un sobrino, Joaquín, llega a dirigir en Madrid el Banco de San Fernando, antecesor del Banco de España. Dimite en 1848 y acaba procesado.[[d32]] De otro hermano, José María, vienen los Fagoaga de Madrid y probablemente los de Altsasu.']},
 {k:'Requena · 1844',t:'Las dos familias de Enrique',b:[
 'Enrique Fagoaga y Rico, el nieto de Martín Esteban, tiene dos familias. Con Isidra Honrubia, tres hijas. Isidra muere en 1871, el año en que nace la pequeña. En 1885 se casa con Isabel Gil Alarte y tiene otros tres hijos.',
 'La hija mediana, Belén, se casa con Alejandro Gil Alarte, el hermano de su madrastra. De ese cruce nace Lucio Gil de Fagoaga, el catedrático que trajo la psicotecnia a España. Por un lado es sobrino del Enrique más joven. Por el otro, su primo.',
@@ -24,6 +34,11 @@ const HIST=[
 'Entra en el cuerpo de secretarios judiciales, pasa por Bujalance y en diciembre de 1924 consigue la plaza de su pueblo. En 1927, en un caso del juzgado, las fotografías las hace él mismo.',
 'En febrero de 1928 Las Provincias felicita al matrimonio: la nena ha superado una enfermedad.[[nen]] Es seguramente Isabel. Trece años después será ella quien cuente cómo murió su padre.',
 {f:'nen',crop:[.255,.285,.255,.25],c:'Las Provincias, 14 de febrero de 1928'}]},
+{k:'Bera y Erratzu · 1921',t:'Un tenor y un maestro',b:[
+'Isidoro Fagoaga nace en un caserío de Bera en 1893 y emigra joven a Argentina. En 1921 debuta en el San Carlo de Nápoles. Será uno de los grandes tenores de Wagner en Italia. También fue escritor.[[d45]]',
+'En Erratzu, en la casa Etxebeltzea, nace en 1897 Blas Fagoaga, sacerdote. Enseña euskera durante décadas en el seminario de Pamplona. De ninguno de los dos sé cómo enlaza con las demás ramas.']},
+{k:'Burgos · verano de 1936',t:'El gobernador de Burgos',b:[
+'En julio de 1936 los sublevados detienen en Burgos a Julián Fagoaga Reus, el gobernador civil de la República. Lo fusilan semanas después. No consta que fuera pariente de los de Requena, donde la guerra llegó a los Fagoaga desde el otro bando.']},
 {k:'Requena · 21 de octubre de 1936',t:'La tarde del 21 de octubre',b:[
 'A las cinco de la tarde Mario, un bedel del instituto, recorre varias casas de Requena con un aviso. En la de Enrique busca a dos hombres: a él y a José Cánovas Serna, el segundo marido de su suegra. El Comité los espera.[[tom]]',
 'Era, según Isabel, para «recibirle una simple declaración». Enrique va enseguida. Queda detenido.[[isa]]',
@@ -48,4 +63,4 @@ const HIST=[
 'Conviene leer todo esto sabiendo quién preguntaba. La Causa General la hizo el bando vencedor para documentar los crímenes del vencido, mientras fusilaba a parte de los señalados. Las familias cuentan lo que vivieron y lo que creían. Los acusados no hablan en ninguna de estas páginas.']},
 {k:'Valencia · desde 1943',t:'Los Fagoaga Caridad',b:[
 'Enrique Fagoaga Cánovas estudia Medicina en Valencia en la promoción de 1943 a 1949. Es médico anestesista en el Clínico y en el Doctor Peset. Se casa con María Pilar Caridad Igelmo y tienen cinco hijos: María Pilar, Enrique, Rafael, María José y Javier.',
-'Enrique tiene a Quique y a Carlos. Rafael, a Paula y a Marta. María José, a Vicent. Javier, a Rocío y a Javier.','De Miguel de Fagoaga, en Bera, a los siete primos hay nueve generaciones.']}];
+'Enrique tiene a Quique y a Carlos. Rafael, a Paula y a Marta. María José, a Vicent. Javier, a Rocío y a Javier.','Y ya hay otra generación. Quique y Pau, hijos de Quique. Laia y Vera, de Marta. Valeria, Carlota y Gonzalo, de Rocío. Javier y Bosco, de Javier. Desde Miguel de Fagoaga, en Bera, son diez.']}];

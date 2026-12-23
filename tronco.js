@@ -164,3 +164,10 @@ const TRONCO={id:'casa',t:'Casa de Fagoaga',s:'Torre y ferrería en Oiartzun, 14
 const RAMAS={};(function f(r,u){r.up=u;RAMAS[r.id]=r;(r.h||[]).forEach(k=>f(k,r))})(TRONCO,null);
 const HEAD=new Set(Object.values(RAMAS).map(r=>r.r).filter(Boolean));HEAD.add('fj0').add('fj1').add('bd1').add('koj');
 const SUELTOS=['x2','x3','ape','jul','jlf','x9'];
+/* ---------- fechas del dibujo familiar: nacimientos, muertes y bodas como momentos de la vida ---------- */
+U('eng',{yrs:'† 1883'});U('jr4',{yrs:'† ago 1879'});
+U('eng',{note:'El árbol familiar escribe «stre 1883» como fecha de su muerte, quizá septiembre. Es antes de la boda de sus padres, en 1885, así que una de las dos fechas debe de estar mal.'});
+for(const[p,y,t]of[['sfh',1896,'Se casa con Emilio Rama Ramos'],['rq1',1897,'Se casa con Alejandro Gil Alarte, según el árbol familiar']])FACT.push({p,y,d:''+y,t,w:'',x:'',dc:''});
+for(const id in P){const p=P[id],m=/^(\d{4})–(\d{4})$/.exec(p.yrs)||[0,(/^n\. (\d{4})$/.exec(p.yrs)||[])[1],(/^† (?:\w+ )?(\d{4})$/.exec(p.yrs)||[])[1]],has=(y,r)=>FACT.some(f=>f.p===id&&f.y===+y&&r.test(f.t));
+ if(m[1]&&!has(m[1],/^Nace/))FACT.push({p:id,y:+m[1],d:m[1],t:'Nace',w:PB[id]||'',x:'',dc:''});
+ if(m[2]&&!has(m[2],/^Muere/))FACT.push({p:id,y:+m[2],d:p.yrs.startsWith('† ago')?'Ago '+m[2]:m[2],t:'Muere',w:'',x:'',dc:''})}

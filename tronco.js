@@ -171,3 +171,9 @@ for(const[p,y,t]of[['sfh',1896,'Se casa con Emilio Rama Ramos'],['rq1',1897,'Se 
 for(const id in P){const p=P[id],m=/^(\d{4})–(\d{4})$/.exec(p.yrs)||[0,(/^n\. (\d{4})$/.exec(p.yrs)||[])[1],(/^† (?:\w+ )?(\d{4})$/.exec(p.yrs)||[])[1]],has=(y,r)=>FACT.some(f=>f.p===id&&f.y===+y&&r.test(f.t));
  if(m[1]&&!has(m[1],/^Nace/))FACT.push({p:id,y:+m[1],d:m[1],t:'Nace',w:PB[id]||'',x:'',dc:''});
  if(m[2]&&!has(m[2],/^Muere/))FACT.push({p:id,y:+m[2],d:p.yrs.startsWith('† ago')?'Ago '+m[2]:m[2],t:'Muere',w:'',x:'',dc:''})}
+/* ---------- cómo cuelgan las ramas en el abanico de todos: [persona, enlace] ---------- */
+const UNE={casa:[['fj0',0],['bd1',1],['ig1',1],['ls1',1],['gz1',1],['s0',2],...SUELTOS.map(i=>[i,2])],bd1:[['mig',1]],mae:[['val0',1]],km1:[['koj',1],['x8',1]]};
+const ORDEN={mar1:['jpz','kch','km1'],km1:['koj','x8','ks1']};
+// ángulo mínimo de las ramas pequeñas, para que se vean
+const MINA={ig1:.13,ls1:.1,gz1:.1,s0:.11,kch:.085,koj:.042,x8:.042,...Object.fromEntries(SUELTOS.map(i=>[i,.03]))};
+const TINTE={nos:[176,214,170],vlc:[207,172,176],mex:[207,192,170],mrt:[207,192,170],zug:[160,190,204],mdr:[189,180,208],hon:[168,204,194],oax:[200,178,200],les:[222,190,164],ign:[219,199,148],goi:[176,202,214],sls:[214,176,160],die:[176,214,170],casa:[207,192,170],'':[206,203,194]};

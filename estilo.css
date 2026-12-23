@@ -15,7 +15,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.018em;line-he
 #top,#bot{position:fixed;left:20px;right:20px;z-index:3;display:flex;align-items:center;justify-content:space-between;pointer-events:none;gap:8px}
 #top{top:calc(18px + var(--st))}#bot{bottom:calc(18px + var(--sb))}
 #top>*,#bot>*{pointer-events:auto}
-.pill{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;border-radius:20px;background:rgba(255,255,254,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:var(--sh);font-size:13px;font-weight:500;white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 16px;border-radius:20px;background:rgba(255,255,254,.96);box-shadow:var(--sh);font-size:13px;font-weight:500;white-space:nowrap}
 button.pill:hover{background:#fff}
 .title{font:400 20px/1 var(--serif);letter-spacing:-.02em;padding:0 13px 0 17px;min-height:42px}.title .ch,.pill .ch{color:var(--soft);width:14px;height:14px}
 kbd{font:500 11px var(--sans);color:var(--soft)}
@@ -31,7 +31,7 @@ kbd{font:500 11px var(--sans);color:var(--soft)}
 .menu button:hover,.menu button[aria-checked=true]{background:var(--wash)}
 /* árbol */
 .pz{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;stroke:none;stroke-width:0}.pz.g{cursor:grabbing}
-.cell{cursor:pointer;stroke:#fff;stroke-width:1.1;transition:filter .15s}.cell:hover{filter:brightness(.93)}.cell.on{stroke:#24231f;stroke-width:1.8}
+.cell{cursor:pointer;stroke:#fff;stroke-width:1.1}@media(hover:hover){.cell:hover{fill-opacity:.72}.mov .cell:hover{fill-opacity:1}}.cell.on{stroke:#24231f;stroke-width:1.8}
 .cell.q{stroke-dasharray:none}
 .lb{fill:#26241f;font-family:var(--serif);letter-spacing:-.012em;pointer-events:none;text-anchor:middle}.lb.dt{fill:#37342d;font-family:var(--sans);letter-spacing:0}
 .hub{cursor:pointer}.hub circle{fill:#fff}
@@ -156,3 +156,6 @@ kbd{font:500 11px var(--sans);color:var(--soft)}
 .hf{max-width:880px;margin:0 auto 10px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 10px}.hf span{color:var(--mid);font-size:13px;margin-right:auto}
 .hf button{display:flex;align-items:center;gap:7px;min-height:38px;padding:0 14px;border-radius:19px;box-shadow:inset 0 0 0 1px var(--line);font-size:13px;font-weight:500;color:var(--mid)}.hf button i{font:500 11.5px var(--sans);opacity:.75}.hf button[aria-pressed=true]{background:var(--sage);color:var(--sageink);box-shadow:none}
 @media(max-width:860px){.hf{gap:6px;padding:0 4px}.hf span{font-size:12px}.hf button{padding:0 10px;font-size:12px;gap:5px}}
+/* capa del árbol */
+.cp{overflow:hidden}.cp>svg{position:absolute;width:100%;height:100%;transform-origin:0 0;will-change:transform;stroke:none;stroke-width:0;overflow:hidden}
+.cp .lb,.cp .bl{text-rendering:geometricPrecision}

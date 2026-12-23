@@ -10,6 +10,7 @@
 | `tronco.js` | La casa de Oiartzun, las ramas y qué prueba cada enlace |
 | `historia.js` | Capítulos de la pestaña Historia |
 | `informe.js` | Informe completo |
+| `peques.js` | La generación más joven |
 | `app.js`, `estilo.css` | La aplicación y su diseño |
 | `mapa.js` | Contornos del mapa (Natural Earth) |
 

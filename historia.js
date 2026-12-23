@@ -1,8 +1,10 @@
 // [[doc]] = nota que abre el documento
 const HIST=[
-{k:'Oiartzun · 1492',t:'Una casa entre hayas',b:[
-'En agosto de 1492 los Reyes Católicos ponen bajo su protección a un ferrón de Oiartzun, Juan de Fagoaga, a sus criados, su ganado y sus ferrerías.[[sal]] Es el papel más antiguo que he encontrado sobre ellos. El apellido es el nombre de su casa y quiere decir lugar de hayas.',
+{k:'Oiartzun · 1454',t:'Una casa entre hayas',b:[
+'El primer Fagoaga con nombre acaba en la cárcel. En 1454 Fernando de Fagoaga, preboste de la Villanueva de Oiartzun, embarga un barco de Bayona en Pasaia. San Sebastián considera suyas esas aguas y lo encierra. Sale libre al año siguiente, después de pedir perdón.[[d55]]',
+'En agosto de 1492 los Reyes Católicos ponen bajo su protección a un ferrón de Oiartzun, Juan de Fagoaga, a sus criados, su ganado y sus ferrerías.[[sal]] El apellido es el nombre de su casa y quiere decir lugar de hayas.',
 {f:'sal',crop:[.02,.02,.96,.3],c:'La carta de 1492, con su nombre arriba'},
+'En 1499 Juan es alcalde, y el padrón del valle cuenta lo que tiene: la casa con su lagar, la ferrería, un molino, manzanos y 120 castaños.[[d99]]',
 'Cien años después el dueño es Martín. Tiene dos hijos de soltero, Miguel y Juan. En 1585 la justicia los persigue por quemar los montes comunales y los dos cruzan a Navarra. En su testamento, Martín los reconoce y les deja cien reales a cada uno para un vestido.[[eje]]',
 'De esa casa salen los Fagoaga de Zugarramurdi, los de Hondarribia y los que se hicieron marqueses en México. Los nuestros probablemente también, pero falta un eslabón para demostrarlo.']},
 {k:'Ciudad de México · 1697',t:'Oro y plata',b:[
